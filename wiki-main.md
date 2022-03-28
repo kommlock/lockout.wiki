@@ -1,3 +1,15 @@
-Lockout, survive at all costs and exfil at //CLASSIFIED\\, once completing obective //CLASSIFIED\\
+[LOAD /MAIN/PRIMARY/OBJECTIVE.OBJCT]
+[LOAD /COGNFUNC/COGNITIVE-LINK.EXE]
+[LOAD /COGNFUNC/CONFIG/PRISONER-CONFIG.CFG]
+[MILITARY ORDER ESTABLISHED]
+[SIANNA BIOLABS EXTERMINATION BUDGET ≅ 13.7T
 
-Objective //CLASSIFIED\\ Inititiated [3/28/2127]
+
+
+
+
+
+
+survive at all costs and exfil at //CLASSIFIED\\, once completing obective //CLASSIFIED\\
+
+Objective /MAIN/PRIMARY/CLASSIFIED.OBJCT\\ Inititiated [3/28/2127]
